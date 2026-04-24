@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Masese Industrial Farm Corporation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">Masese Industrial Farm Corporation</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#application-form">Apply Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="careers-hero">
+        <div class="hero-text">
+            <h2>Join Our Team – Grow With Us</h2>
+            <p>Masese Industrial Farm Corporation is an equal‑opportunity employer that values professionalism, experience, and dedication.</p>
+        </div>
+    </section>
+
+    <section class="requirements">
+        <h2 class="section-title">Recruitment Requirements</h2>
+        <div class="req-grid">
+            <div class="req-card">
+                <h3>✅ Minimum 1 year of experience</h3>
+                <p>All applicants must have at least one year of relevant work experience in agriculture, production, or a related field.</p>
+            </div>
+            <div class="req-card">
+                <h3>💍 Marital status (specific roles)</h3>
+                <p><strong>Farm Manager, Supervisors, and Accountants</strong> must be married. This policy supports family stability and long‑term commitment.</p>
+            </div>
+            <div class="req-card">
+                <h3>🎓 Student internships</h3>
+                <p>Agricultural students from <strong>Bugema University & Kampala International University</strong> are welcome for research and internship placements.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="openings" class="openings">
+        <h2 class="section-title">Current Openings</h2>
+        <div class="jobs-grid">
+            <div class="job">Farm Manager (married required)</div>
+            <div class="job">Supervisor – Dairy & Crop (married required)</div>
+            <div class="job">Accountant (married required)</div>
+            <div class="job">Agronomist</div>
+            <div class="job">Livestock Technician</div>
+            <div class="job">Sales Executive</div>
+            <div class="job">Supply Chain Coordinator</div>
+            <div class="job">Sustainability Specialist</div>
+        </div>
+        <p class="note">* All positions require at least 1 year of experience. Mention your marital status in the form if applying for Farm Manager, Supervisor, or Accountant.</p>
+    </section>
+
+    <!--------------------- Recruitment Application Form --------------------->
+    <section id="application-form" class="application-form">
+        <h2 class="section-title">Job Application Form</h2>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <select name="position" required>
+                <option value="">Select Position Applying For</option>
+                <option value="Farm Manager">Farm Manager (married required)</option>
+                <option value="Supervisor">Supervisor (married required)</option>
+                <option value="Accountant">Accountant (married required)</option>
+                <option value="Agronomist">Agronomist</option>
+                <option value="Livestock Technician">Livestock Technician</option>
+                <option value="Sales Executive">Sales Executive</option>
+                <option value="Supply Chain Coordinator">Supply Chain Coordinator</option>
+                <option value="Sustainability Specialist">Sustainability Specialist</option>
+            </select>
+
+            <input type="number" name="experience" placeholder="Years of Experience (minimum 1)" min="1" step="1" required>
+
+            <select name="marital_status">
+                <option value="">Marital Status (required for Manager/Supervisor/Accountant)</option>
+                <option value="Married">Married</option>
+                <option value="Single">Single</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="cv">Upload CV (PDF or DOC):</label>
+            <input type="file" name="cv" accept=".pdf,.doc,.docx" required>
+
+            <textarea name="cover" placeholder="Brief cover letter / why you're a good fit" rows="4"></textarea>
+            <button type="submit">Submit Application</button>
+        </form>
+    </section>
+
+    <!--------------------- Contact Section --------------------->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact HR</h2>
+        <div class="contact-info">
+            <p><strong>Masese Industrial Farm Corporation – Human Resources</strong></p>
+            <p>📍 Plot No-147/M, Masese Industrial Area, Walukuba, Jinja City, Uganda</p>
+            <p>📬 P.O. Box 1786, Jinja, Uganda</p>
+            <p>📞 +256‑XXX‑XXXXXX | ✉️ careers@Masesefarm.ug</p>
+            <p>✅ UNBS Certified – Hygiene & Quality First</p>
+        </div>
+        <form action="#" method="post">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Your Message (recruitment inquiries)" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Masese Industrial Farm Corporation — Masese Industrial Area, Jinja City, Uganda | P.O. Box 1786 | UNBS Certified</p>
+    </footer>
+
+</body>
+</html>
